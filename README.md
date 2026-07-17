@@ -18,7 +18,7 @@ Ouster LiDAR sensors utilize the **IPv4 Link-Local (APIPA)** protocol (`169.254.
 
 ### Method A: Automated Script (Recommended)
 We have generated a custom script in your directory to automate this.
-1. Locate [SetupSensorNetwork.bat](file:///C:/Users/band01/.gemini/antigravity/scratch/SetupSensorNetwork.bat) (or run the shortcut in your open explorer window).
+1. Locate the `SetupSensorNetwork.bat` script in the repository.
 2. Right-click the file and select **Run as administrator**.
 3. The script will automatically add a secondary link-local IP (`169.254.1.10`) to your interface, preserving your existing configuration, and launch the Ouster web dashboard.
 
@@ -103,6 +103,6 @@ We performed a lookup on the MAC address Organizationally Unique Identifier (OUI
 
 ### Step 4: Automating the Remedy
 Knowing the host security restrictions prevented us from directly modifying network configurations, we created:
-* [SetupSensorNetwork.ps1](file:///C:/Users/band01/.gemini/antigravity/scratch/SetupSensorNetwork.ps1): Contains logic to verify the interface and add the secondary address.
-* [SetupSensorNetwork.bat](file:///C:/Users/band01/.gemini/antigravity/scratch/SetupSensorNetwork.bat): Automates the run-as-administrator privilege request.
-* We opened File Explorer directly to `C:\Users\band01\.gemini\antigravity\scratch` so you can launch the script with a double-click.
+* [SetupSensorNetwork.ps1](./SetupSensorNetwork.ps1): Contains logic to verify the interface and add the secondary address.
+* [SetupSensorNetwork.bat](./SetupSensorNetwork.bat): Automates the run-as-administrator privilege request.
+* You can launch the script by running the batch file as an Administrator.
